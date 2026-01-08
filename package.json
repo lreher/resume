@@ -1,0 +1,28 @@
+{
+  "name": "resume",
+  "version": "1.0.0",
+  "description": "Interactive Resume",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild client/index.jsx --bundle --outfile=client/dist/out.js",
+    "watch": "esbuild client/index.jsx --bundle --outfile=client/dist/out.js --watch",
+    "serve": "node server/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lreher/resume.git"
+  },
+  "author": "Lucas Reher",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lreher/resume/issues"
+  },
+  "homepage": "https://github.com/lreher/resume#readme",
+  "devDependencies": {
+    "esbuild": "0.27.2"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
